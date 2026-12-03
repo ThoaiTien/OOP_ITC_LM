@@ -33,7 +33,7 @@ public class SinhVien {
     }
     public void setDiem(double diem){
         if (diem >= 0 && diem <=10){
-            this.diem=Getdiem();
+            this.diem=diem;
         }
     }
     public String xepLoai() {
