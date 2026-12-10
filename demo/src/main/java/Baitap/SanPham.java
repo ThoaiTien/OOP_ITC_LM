@@ -21,7 +21,7 @@ public class SanPham {
     public String GetTenSP(){
         return this.tenSP;
     }
-    public double donGiaSP(){
+    public double GetDonGiaSP(){
         return this.donGiaSP;
     }
     public double giamGiaSP(){
@@ -53,13 +53,8 @@ public class SanPham {
         System.out.println("Thue Nhap khau cua san pham la: "+getThueNhapKhau());
     }
     public static void main(String[] args) {
-        SanPham sp1 = new SanPham();
-        SanPham sp2 = new SanPham();
-        sp1.nhapSP();
-        sp2.nhapSP();
-        sp1.xuatSP();
-        sp2.xuatSP();
-        SanPham sp3 = new SanPham("HUSUhuahud", 15000);
+        SanPham sp3 = new SanPham("HUSUhuahud", 15000, 10000);
+        sp3.setDonGiaSP(10000);
         sp3.xuatSP();
     }
 }
