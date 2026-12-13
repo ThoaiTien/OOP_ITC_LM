@@ -21,13 +21,16 @@ public class SinhVienNangCao {
         return this.maSV;
     }
     public String GetHoTen(){
-        return this.GetHoTen();
+        return this.hoTen;
     }
     public int GetTuoi(){
         return this.tuoi;
     }
     public double GetDiemTrungBinh(){
         return this.diemTrungBinh;
+    }
+    public void setHoTen(String hoTen){
+        this.hoTen=hoTen;
     }
     public void setTuoi(int tuoi){
         if (tuoi>=18&&tuoi<=100){
@@ -56,7 +59,7 @@ public class SinhVienNangCao {
     }
     public void hienThiThongTin(){
         System.out.println(maSV +" " +hoTen +" " +tuoi +" " +diemTrungBinh +" ");
-    }
+    } 
 
     public static void main(String[] args) {
         ArrayList<SinhVienNangCao> ds = new ArrayList<>();
